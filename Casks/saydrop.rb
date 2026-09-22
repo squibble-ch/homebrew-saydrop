@@ -1,6 +1,6 @@
 cask "saydrop" do
-  version "0.4.7"
-  sha256 "b76a612112fba5cd575bd6d72074c21d3b3a34b087212de1275777d9b22f34dd"
+  version "0.4.8"
+  sha256 "b6b172d064e45aee8757b4060090632740a1150b5f0b9c6017b2b9f5ce3a9b9f"
 
   url "https://saydrop.squibble.ch/downloads/Saydrop-v#{version}.dmg"
   name "Saydrop"
